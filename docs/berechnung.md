@@ -53,12 +53,12 @@ Die Lok kippt, wenn das Moment der Zentrifugalkraft um die äußere Rille größ
 
 $$m\frac{v^2}{r}\,h_S > m g \frac{s}{2} \quad\Rightarrow\quad v_\text{kipp} = \sqrt{\frac{g\,s\,r}{2\,h_S}}$$
 
-Mit s = 20 mm und h_S ≈ 25 mm (Massenbilanz im Skript):
+Mit s = 26 mm (gemessener Rillenmitten-Abstand) und h_S ≈ 25 mm (Massenbilanz im Skript):
 
 | Kurve | r (Gleismitte) | v_kipp | Sicherheit bei 0,5 m/s |
 |---|---|---|---|
-| kurz E1 | ≈ 110 mm | 0,65 m/s | 1,7 |
-| groß E | ≈ 202 mm | 0,88 m/s | 3,1 |
+| kurz E1 | ≈ 110 mm | 0,74 m/s | 2,2 |
+| groß E | ≈ 202 mm | 1,01 m/s | 4,0 |
 
 Deshalb sitzt der schwere Ballast **unten**. Vollgas in der kurzen Kurve kann die Lok trotzdem umwerfen.
 

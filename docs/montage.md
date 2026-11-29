@@ -8,7 +8,7 @@ Zeitbedarf: ca. 2–3 Stunden (ohne Druckzeit).
 
 ## 1. Achsen vorbereiten
 
-1. Zwei Stücke Silberstahl Ø 3 mm auf **44 mm** absägen, Enden anfasen und entgraten.
+1. Zwei Stücke Silberstahl Ø 3 mm auf **48 mm** absägen, Enden anfasen und entgraten.
 2. Die 4 Kugellager MR63ZZ **von innen** in die Lagersitze des Fahrgestells drücken, bis sie bündig sind. Ein Lager sollte sich anschließend leicht drehen.
 
 ## 2. Achsen einbauen
@@ -23,7 +23,7 @@ Die Teile werden innen im Fahrgestell auf die Achse gefädelt. Beispiel für die
    4. **Rad**, die Nabe zeigt zur Mitte
    5. **Ritzel**, die breite Nabe zeigt zum Rad, die Nase zum Lager
 3. Achse durch das linke Lager schieben, bis sie auf beiden Seiten bündig ist.
-4. Die Räder auf **20 mm Abstand von Radmitte zu Radmitte** ausrichten und mittig zu den Bodenausschnitten setzen. Ritzel und Distanzhülse gegen die Lager-Innenringe schieben. **Axialspiel ca. 0,2 mm**, die Achse muss sich frei drehen.
+4. Die Räder auf **26 mm Abstand von Radmitte zu Radmitte** (= Rillenabstand) ausrichten und mittig zu den Bodenausschnitten setzen. Ritzel und Distanzhülse gegen die Lager-Innenringe schieben. **Axialspiel ca. 0,2 mm**, die Achse muss sich frei drehen.
 5. Räder und Ritzel mit einem Tropfen Fügekleber oder Sekundenkleber sichern. Vorsicht, nicht ins Lager laufen lassen.
 6. Die **O-Ringe** in die Radnuten ziehen.
 
@@ -34,7 +34,7 @@ Die Teile werden innen im Fahrgestell auf die Achse gefädelt. Beispiel für die
 
 ## 4. Motoren einsetzen
 
-1. Den Motor auf Mittelsäule und Endstütze legen. Die Welle zeigt zur Seite des Ritzels.
+1. Den Motor auf die Mittelsäule legen (sie trägt ihn auf ca. zwei Drittel seiner Länge; das Motorende liegt frei über dem Rad). Die Welle zeigt zur Seite des Ritzels.
 2. Kontrollieren, dass die Zahnräder **auf voller Breite** und mit etwas Flankenspiel kämmen. Die Achse von Hand drehen: Es darf nichts haken.
 3. **Probelauf** mit 3–6 V direkt am Motor: Beide Motoren einzeln anschließen und die Polung so wählen, dass **jeder Motor die Lok vorwärts schiebt**. Die Kabel markieren (Edding/Schrumpfschlauch), damit die Zuordnung klar ist (siehe [schaltplan.md](schaltplan.md)).
 
@@ -91,6 +91,6 @@ Danach den Zapfen der Kupplung mit 2K-Epoxid in die Tasche der Stirnwand kleben.
 | Lok ruckelt, ein Motor bremst | Motoren arbeiten gegeneinander → hinteren Motor umpolen |
 | Zahnräder klackern | Motor sitzt nicht fest → Platte prüfen, ggf. 0,5 mm Schaumband zwischen Rippe und Motor |
 | Räder drehen durch | mehr Ballast (Mitte), O-Ringe säubern |
-| Lok hakt in Kurven | Achsspiel prüfen, Räder genau auf 20 mm ausrichten; bei E1: `radstand` verkleinern |
+| Lok hakt in Kurven | Achsspiel prüfen, Räder genau auf 26 mm ausrichten; bei E1: `radstand` verkleinern |
 | Lok geht unter Last aus | Schutzschaltung TP4056 oder MT3608 überlastet → nicht blockieren lassen; Akku geladen? |
 | Lok fährt nicht | Hauptschalter an? 6 V am MT3608-Ausgang? Fahrtrichtungsschalter in Endstellung? |

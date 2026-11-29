@@ -45,7 +45,7 @@ rad_b = 4.0              # mm
 rille_b = 6.0            # mm
 rille_t = 3.0            # mm
 h_schwerpunkt = 0.0226   # m über Schienenoberkante (aus Massenbilanz)
-spur = 0.020             # m Rillenmitte-Abstand
+spur = 0.026             # m Rillenmitte-Abstand (gemessen: innen 20, außen 32 mm)
 
 akku_Wh = 3.6 * 2.5      # 18650, 2500 mAh
 eta_wandler = 0.85

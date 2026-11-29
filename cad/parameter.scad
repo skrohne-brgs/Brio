@@ -11,11 +11,13 @@
 $fn = 64;
 
 // ---------------------------------------------------------------------
-// 1) Schiene  –  BITTE MIT MESSSCHIEBER AN DEINEN SCHIENEN NACHMESSEN!
+// 1) Schiene  –  an Original-Brio-Schienen gemessen
 // ---------------------------------------------------------------------
-spur_mitte     = 20;    // Abstand Rillenmitte – Rillenmitte
-rille_breite   = 6;     // Breite einer Rille
+spur_innen     = 20;    // Abstand der Rillen-Innenkanten
+spur_aussen    = 32;    // Abstand der Rillen-Außenkanten
 rille_tiefe    = 3;     // Tiefe einer Rille (Rad läuft auf dem Rillengrund)
+rille_breite   = (spur_aussen - spur_innen)/2;   // 6
+spur_mitte     = (spur_aussen + spur_innen)/2;   // 26 = Abstand Rillenmitte – Rillenmitte
 schiene_breite = 40;
 
 // ---------------------------------------------------------------------
@@ -30,8 +32,8 @@ nut_grund_d    = rad_d - 2*oring_schnur;                      // 19
 rad_nabe_d     = 7;     // Nabe innen
 rad_nabe_l     = 2;     // Nabe ragt nach innen
 y_rad          = spur_mitte/2;          // Radmitte quer
-y_rad_innen    = y_rad - rad_b/2;       // 8
-y_rad_aussen   = y_rad + rad_b/2;       // 12
+y_rad_innen    = y_rad - rad_b/2;       // 11
+y_rad_aussen   = y_rad + rad_b/2;       // 15
 
 // ---------------------------------------------------------------------
 // 3) Achsen, Lager, Radstand
@@ -70,20 +72,22 @@ flanken_spiel  = 0.15;  // zusätzlicher Achsabstand
 achsabstand    = modul*(z_ritzel + z_motorrad)/2 + flanken_spiel; // 17.15
 z_motor        = z_achse + achsabstand;      // Motormitte 25.15 über Schiene
 
-// Lage der Zahnräder quer: außerhalb des Rades, innerhalb der Wand
-y_zahn_innen   = 13;
-y_zahn_aussen  = y_zahn_innen + zahn_b;      // 17
-y_getr_flansch = 8;     // Getriebe-Stirnseite des Motors (Welle zeigt nach außen)
+// Lage quer (alles aus der Spurweite abgeleitet):
+//   Rad | 0,5 Nabe | Zahnrad 4 | 0,8 Nase + 0,2 Spiel | Lager in der Wand
+y_zahn_innen   = y_rad_aussen + 0.5;           // 15.5
+y_zahn_aussen  = y_zahn_innen + zahn_b;        // 19.5
+y_wand_innen   = y_zahn_aussen + 1.0;          // 20.5  Innenseite Seitenwand unten (Lagersitz)
+y_getr_flansch = y_zahn_innen - 3 - 2;         // 10.5  Getriebe-Stirnseite (2 mm Luft zur Zahnradnabe)
 
 // ---------------------------------------------------------------------
 // 6) Fahrgestell / Gehäuse
 // ---------------------------------------------------------------------
 lok_l          = 120;   // Länge ohne Kupplungen
-lok_b          = 44;    // Breite
+wand_unten     = 3.5;   // Seitenwand im Lagerbereich (Lagersitz 2,5 + 1 mm)
+lok_b          = 2*(y_wand_innen + wand_unten);   // 48 Breite
 boden_z        = 2;     // Bodenfreiheit über Schienenoberkante
 boden_d        = 2;     // Bodenstärke
-wand_unten     = 4;     // Seitenwand im Lagerbereich (y 18..22)
-wand_oben      = 2;     // Seitenwand oberhalb z_wandstufe (y 20..22)
+wand_oben      = 2;     // Seitenwand oberhalb z_wandstufe
 z_wandstufe    = 16;
 stirnwand      = 2.5;
 z_fg_oben      = z_motor + n20_h/2 - 0.15;   // Oberkante Fahrgestell ~ 30
@@ -106,7 +110,7 @@ halter_h       = 19;
 // Schrauben M2 (Gehäuse + Platte + Fahrgestell in einem Rutsch)
 schraube_d     = 2.2;   // Durchgang
 kern_d         = 1.6;   // Kernloch für M2 in Kunststoff
-schraub_pos    = [[ 54,  19], [ 54, -19], [-58,  17], [-58, -17]];
+schraub_pos    = [[ 54,  21], [ 54, -21], [-58,  19], [-58, -19]];
 
 // Kupplung (Neodym-Scheibenmagnet 10 x 3 mm)
 magnet_d       = 10;

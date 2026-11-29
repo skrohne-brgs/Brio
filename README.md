@@ -12,7 +12,7 @@ Selbstgebaute Akku-Lok für Holzeisenbahnen im Brio-Format. Sie hat ein 3D-gedru
 | Antrieb | 2 × N20 6 V 300 U/min, je Achse ein Motor, Stirnradstufe z24 → z10 |
 | Energie | 1 × 18650 Li-Ion (2500 mAh), Laden per USB-C, ca. 6–8 h Fahrzeit |
 | Bedienung | Hauptschalter, Schalter vor/zurück, Drehknopf (Schornstein) für die Geschwindigkeit |
-| Maße | 120 × 44 × 75 mm (ohne Kupplungen), Masse ca. 235 g, Radstand 34 mm |
+| Maße | 120 × 48 × 75 mm (ohne Kupplungen), Masse ca. 235 g, Radstand 34 mm |
 | Kosten | ca. 40 € Material (siehe Stückliste) |
 
 ## Ordner
@@ -31,7 +31,7 @@ Selbstgebaute Akku-Lok für Holzeisenbahnen im Brio-Format. Sie hat ein 3D-gedru
 
 ## So gehst du vor
 
-1. **Schiene nachmessen** (Messschieber): Rillenabstand, Rillenbreite, Rillentiefe und die Höhe der Kupplung an einem Brio-Wagen. Die Werte trägst du in `cad/parameter.scad` ein. Danach erzeugst du die Dateien mit `tools/export.sh` neu. Die mitgelieferten STLs gehen von 20 mm Rillenabstand, 6 mm Rillenbreite und 3 mm Tiefe aus.
+1. **Kupplungshöhe nachmessen**: Die Schienenmaße sind an Original-Brio-Schienen gemessen und eingetragen: Rillen-Innenkanten 20 mm, Außenkanten 32 mm auseinander, also 6 mm breite Rillen mit 26 mm Mittenabstand, 3 mm tief. Offen ist nur noch die Höhe der Magnetmitte an einem Brio-Wagen (angenommen: 14 mm, `kupplung_z`). Nach jeder Änderung in `cad/parameter.scad` erzeugst du die Dateien mit `tools/export.sh` neu.
 2. **Teile bestellen**: [docs/stueckliste.md](docs/stueckliste.md)
 3. **Drucken**: [docs/druck.md](docs/druck.md). Zuerst ein Ritzel und ein Rad drucken und die Passung auf der Achse testen.
 4. **Elektronik verdrahten**: [docs/schaltplan.md](docs/schaltplan.md)
@@ -44,7 +44,8 @@ Die Physik hinter der Auslegung steht in [docs/berechnung.md](docs/berechnung.md
 
 ## Bekannte Unsicherheiten
 
-- **Schienenmaße**: Brio veröffentlicht keine Profilmaße. Bitte selbst nachmessen. Andere Hersteller wie IKEA Lillabo oder Bigjigs weichen leicht ab.
+- **Schienenmaße**: an Brio-Schienen gemessen (innen 20, außen 32, Tiefe 3 mm). Schienen anderer Hersteller wie IKEA Lillabo oder Bigjigs können leicht abweichen.
+- **Breite**: Durch den Rillenabstand von 26 mm liegen die Zahnräder außerhalb der Räder. Die Lok ist deshalb 48 mm breit und steht 4 mm je Seite über die 40 mm breite Schiene über.
 - **Kurze Kurve E1** (ca. 90 mm Innenradius): Nach der bewusst strengen Rechnung ist der Schräglauf der starren Achsen knapp. Die große Kurve E ist unkritisch. Falls die Lok in E1 hakt, `radstand` verkleinern oder `rad_d` auf 20 mm reduzieren.
 - **Motordaten**: Günstige N20-Motoren streuen stark. Die Geschwindigkeit stellst du ohnehin mit dem Drehknopf ein.
 

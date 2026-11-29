@@ -15,7 +15,7 @@ Die Preise sind ungefähre Werte (2026). Viele Teile gibt es nur in Mehrfachpack
 | 7 | 1 | Schiebeschalter 1 × UM | SS12D00G3 (Hauptschalter) | 0,30 |
 | 8 | 1 | Schiebeschalter 2 × UM | z. B. SS22D06 / SS22F25 (Fahrtrichtung, ON-ON) | 0,40 |
 | 9 | 4 | Kugellager MR63ZZ | 3 × 6 × 2,5 mm | 4,00 |
-| 10 | 1 | Silberstahl Ø 3 mm h9 | 2 Stücke à 44 mm (Säge, Kanten entgraten) | 3,00 |
+| 10 | 1 | Silberstahl Ø 3 mm h9 | 2 Stücke à 48 mm (Säge, Kanten entgraten) | 3,00 |
 | 11 | 4 | O-Ring 18 × 1,5 NBR 70 | Gummireifen für mehr Haftung | 2,00 |
 | 12 | 2 | Neodym-Scheibenmagnet 10 × 3 mm | N35, vernickelt | 1,00 |
 | 13 | 4 | Zylinderschraube M2 × 20 | ISO 4762 / DIN 912, Edelstahl | 1,00 |

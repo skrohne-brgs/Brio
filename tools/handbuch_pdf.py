@@ -186,8 +186,7 @@ def seite_bauen(teile, titel, seiten, katex):
 <section class="inhalt"><h1>Inhalt</h1><ol>{eintraege}</ol>
   <div class="notizen"><h2>Meine Messwerte &amp; Notizen</h2>
   <table><tr><th style="width:55%">Größe</th><th>Wert (gemessen)</th></tr>
-  <tr><td>Rillenabstand Mitte–Mitte (Soll 20)</td><td></td></tr>
-  <tr><td>Rillenbreite (Soll 6) / Rillentiefe (Soll 3)</td><td></td></tr>
+  <tr><td>Radabstand Mitte–Mitte nach Montage (Soll 26)</td><td></td></tr>
   <tr><td>Kupplungshöhe Magnetmitte an Brio-Wagen (Soll 14)</td><td></td></tr>
   <tr><td>Ausgangsspannung MT3608 (Soll 6,0 V)</td><td></td></tr>
   <tr><td>Zeit für 1,44 m (Soll 2,9 s ≙ 0,5 m/s)</td><td></td></tr>

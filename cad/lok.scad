@@ -73,7 +73,7 @@ module motorrad() {
 }
 
 // Distanzhülse (Lager-Innenring <-> Rad) auf der Seite ohne Zahnrad
-hulse_l = (lok_b/2 - wand_unten) - y_rad_aussen - 0.2;   // 5,55
+hulse_l = y_wand_innen - y_rad_aussen - 0.2;   // 5,3
 module distanzhuelse() {
     difference() {
         union() {
@@ -132,24 +132,21 @@ module rampen() {
 // Halterungen für EINEN Antrieb (vorne); hinten = um 180° gedreht
 module antrieb_halter() {
     xa = x_achse;
-    // Mittelsäule unter dem Motor (Achse läuft frei hindurch)
-    translate([xa - n20_b/2, -5, boden_z]) cube([n20_b, 10, z_motor - n20_h/2 - boden_z]);
-    // Endstütze unter dem Motorende (an der Seitenwand, 45°-druckbar)
-    hull() {
-        translate([xa - n20_b/2, -lok_b/2, z_motor - n20_h/2 - 1.2]) cube([n20_b, lok_b/2 - 13.5, 1.2]);
-        translate([xa - n20_b/2, -lok_b/2, z_wandstufe - 4]) cube([n20_b, wand_unten, 1]);
-    }
+    // Mittelsäule unter dem Motor (Achse läuft frei hindurch); reicht quer bis
+    // kurz vor die Radnaben und trägt den Motor auf ca. 2/3 seiner Länge
+    sb = y_rad_innen - rad_nabe_l - 0.75;
+    translate([xa - n20_b/2, -sb, boden_z]) cube([n20_b, 2*sb, z_motor - n20_h/2 - boden_z]);
 }
 
 module antrieb_aussparung() {
     xa = x_achse;
-    yi = lok_b/2 - wand_unten;          // Wand-Innenseite unten (18)
+    yi = y_wand_innen;                  // Wand-Innenseite unten
     // Lagersitze (von innen eingepresst) + Achsdurchgang
     translate([xa, yi - 0.01, z_achse]) rotate([-90, 0, 0]) cylinder(d = lager_d + 0.05, h = lager_b);
     translate([xa, -yi + 0.01, z_achse]) rotate([90, 0, 0]) cylinder(d = lager_d + 0.05, h = lager_b);
     translate([xa, 0, z_achse]) rotate([90, 0, 0]) cylinder(d = 3.6, h = lok_b + 2, center = true);
     // Bohrung in der Mittelsäule
-    translate([xa, 0, z_achse]) rotate([90, 0, 0]) cylinder(d = 5, h = 12, center = true);
+    translate([xa, 0, z_achse]) rotate([90, 0, 0]) cylinder(d = 5, h = 2*y_rad_innen, center = true);
     // Radausschnitte im Boden
     for (s = [-1, 1])
         translate([xa - 12.5, s > 0 ? y_rad_innen - 0.75 : -y_rad_aussen - 0.75, -1])
@@ -199,7 +196,7 @@ module fahrgestell() {
 // ---------------------------------------------------------------------
 module motor_rippen() {
     zo = z_fg_oben; xa = x_achse;
-    ym = y_getr_flansch - n20_l;                       // Motorende (-16)
+    ym = y_getr_flansch - n20_l;                       // Motorende (-13.5)
     for (s = [-1, 1])
         translate([xa + s*(n20_b/2 + 0.2) + (s > 0 ? 0 : -1.2), ym + 2, zo - 4]) cube([1.2, n20_l - 4, 4.01]);
     translate([xa - 5, y_getr_flansch + 0.2, zo - 2.5]) cube([10, 1.2, 2.51]);          // Anschlag Getriebe
@@ -285,7 +282,7 @@ module n20_dummy() {   // Getriebe-Stirnseite bei y = y_getr_flansch, Welle zeig
 }
 
 module antrieb_einbau() {
-    xa = x_achse; yi = lok_b/2 - wand_unten;
+    xa = x_achse; yi = y_wand_innen;
     color("Silver") translate([xa, 0, z_achse]) rotate([90, 0, 0]) cylinder(d = achse_d, h = lok_b - 0.5, center = true);
     color("BurlyWood") {
         translate([xa,  y_rad_aussen, z_achse]) rotate([ 90, 0, 0]) rad();
