@@ -95,7 +95,7 @@ rampe_x        = 30;    // ab hier steigt der Boden zu den Enden an
 rampe_steig    = 0.2;   // 20 % -> Ende 6 mm höher (Rampenübergänge!)
 
 // Ballastfach in der Mitte (zwischen den Achsen)
-ballast_x      = x_achse - rad_d/2 - 1.6;   // Innenseite der Trennwand (4.4)
+ballast_x      = x_achse - 12.5 - 1.2;      // Innenseite der Trennwand (3.3); Wand endet am Radausschnitt -> keine Stützen
 ballast_h      = 17.5;  // Oberkante Trennwände (Motorzahnrad läuft darüber)
 
 // Akkuträger-Platte

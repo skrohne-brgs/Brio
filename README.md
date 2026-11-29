@@ -23,9 +23,11 @@ Selbstgebaute Akku-Lok für Holzeisenbahnen im Brio-Format. Sie hat ein 3D-gedru
 | `cad/lok.scad` | Parametrisches OpenSCAD-Modell aller Druckteile und der Baugruppe |
 | `cad/zahnrad_lib.scad` | Evolventen-Zahnräder |
 | `stl/` | Fertige Druckdateien in Druckorientierung |
+| `prusa/` | **Fertige PrusaSlicer-Projekte (.3mf) für MK4/MK4S mit PETG**, dazu G-Code für den MK4 (siehe [docs/druck.md](docs/druck.md)) |
 | `bilder/` | Vorschaubilder und Kennlinie |
 | `tools/auslegung.py` | Physikalische Auslegung (Drehzahl, Zugkraft, Haftung, Kippen, Kurven, Laufzeit) |
 | `tools/export.sh` | Erzeugt alle STL- und Bilddateien nach Parameteränderungen neu |
+| `tools/prusa_projekte.py` | Erzeugt die PrusaSlicer-Projekte und den G-Code neu |
 | `docs/` | Stückliste, Schaltplan, Druck, Montage, Berechnung, Sicherheit |
 | `handbuch.pdf` | **Alle Dokumente als ein druckbares A4-Handbuch** (erzeugt mit `tools/handbuch_pdf.py`) |
 

@@ -6131,6 +6131,20 @@ solid OpenSCAD_Model
       vertex 53.6517 -19.8517 0
     endloop
   endfacet
+  facet normal 0.595918 -0.803046 0
+    outer loop
+      vertex 53.2387 -20.0724 0
+      vertex 53.3333 -20.0022 2
+      vertex 53.2387 -20.0724 2
+    endloop
+  endfacet
+  facet normal 0.595918 -0.803046 0
+    outer loop
+      vertex 53.3333 -20.0022 2
+      vertex 53.2387 -20.0724 0
+      vertex 53.3333 -20.0022 0
+    endloop
+  endfacet
   facet normal 0.998786 0.0492599 0
     outer loop
       vertex 52.8058 -21.1176 2
@@ -6607,18 +6621,18 @@ solid OpenSCAD_Model
       vertex 55.0583 -20.4343 2
     endloop
   endfacet
-  facet normal 0.595918 -0.803046 0
+  facet normal -0.857867 0.513871 0
     outer loop
-      vertex 53.2387 -20.0724 0
-      vertex 53.3333 -20.0022 2
-      vertex 53.2387 -20.0724 2
+      vertex 54.9978 -21.6667 0
+      vertex 55.0583 -21.5657 2
+      vertex 55.0583 -21.5657 0
     endloop
   endfacet
-  facet normal 0.595918 -0.803046 0
+  facet normal -0.857867 0.513871 0
     outer loop
-      vertex 53.3333 -20.0022 2
-      vertex 53.2387 -20.0724 0
-      vertex 53.3333 -20.0022 0
+      vertex 55.0583 -21.5657 2
+      vertex 54.9978 -21.6667 0
+      vertex 54.9978 -21.6667 2
     endloop
   endfacet
   facet normal -0.0492599 0.998786 0
@@ -6717,20 +6731,6 @@ solid OpenSCAD_Model
       vertex 52.8517 -20.6517 0
       vertex 52.8231 -20.7659 2
       vertex 52.8231 -20.7659 0
-    endloop
-  endfacet
-  facet normal -0.857867 0.513871 0
-    outer loop
-      vertex 54.9978 -21.6667 0
-      vertex 55.0583 -21.5657 2
-      vertex 55.0583 -21.5657 0
-    endloop
-  endfacet
-  facet normal -0.857867 0.513871 0
-    outer loop
-      vertex 55.0583 -21.5657 2
-      vertex 54.9978 -21.6667 0
-      vertex 54.9978 -21.6667 2
     endloop
   endfacet
   facet normal -0.941761 0.336283 0
@@ -7039,6 +7039,20 @@ solid OpenSCAD_Model
       vertex -58.6667 19.9978 2
       vertex -58.7613 19.9276 0
       vertex -58.6667 19.9978 0
+    endloop
+  endfacet
+  facet normal -0.427758 0.903893 0
+    outer loop
+      vertex -57.4343 17.9417 0
+      vertex -57.5408 17.8913 2
+      vertex -57.4343 17.9417 2
+    endloop
+  endfacet
+  facet normal -0.427758 0.903893 0
+    outer loop
+      vertex -57.5408 17.8913 2
+      vertex -57.4343 17.9417 0
+      vertex -57.5408 17.8913 0
     endloop
   endfacet
   facet normal 0.803046 -0.595918 0
@@ -7599,20 +7613,6 @@ solid OpenSCAD_Model
       vertex -58.9276 18.2387 0
       vertex -58.8485 18.1515 2
       vertex -58.8485 18.1515 0
-    endloop
-  endfacet
-  facet normal -0.427758 0.903893 0
-    outer loop
-      vertex -57.4343 17.9417 0
-      vertex -57.5408 17.8913 2
-      vertex -57.4343 17.9417 2
-    endloop
-  endfacet
-  facet normal -0.427758 0.903893 0
-    outer loop
-      vertex -57.5408 17.8913 2
-      vertex -57.4343 17.9417 0
-      vertex -57.5408 17.8913 0
     endloop
   endfacet
   facet normal -0.0492599 0.998786 0
@@ -8371,6 +8371,20 @@ solid OpenSCAD_Model
       vertex -57.1515 -18.1515 0
     endloop
   endfacet
+  facet normal 0.970042 -0.242935 0
+    outer loop
+      vertex -59.1769 -18.7659 2
+      vertex -59.1483 -18.6517 0
+      vertex -59.1483 -18.6517 2
+    endloop
+  endfacet
+  facet normal 0.970042 -0.242935 0
+    outer loop
+      vertex -59.1483 -18.6517 0
+      vertex -59.1769 -18.7659 2
+      vertex -59.1769 -18.7659 0
+    endloop
+  endfacet
   facet normal -0.970042 0.242935 0
     outer loop
       vertex -56.8517 -19.3483 0
@@ -8495,20 +8509,6 @@ solid OpenSCAD_Model
       vertex -58.4592 -20.1087 2
       vertex -58.3483 -20.1483 0
       vertex -58.4592 -20.1087 0
-    endloop
-  endfacet
-  facet normal 0.970042 -0.242935 0
-    outer loop
-      vertex -59.1769 -18.7659 2
-      vertex -59.1483 -18.6517 0
-      vertex -59.1483 -18.6517 2
-    endloop
-  endfacet
-  facet normal 0.970042 -0.242935 0
-    outer loop
-      vertex -59.1483 -18.6517 0
-      vertex -59.1769 -18.7659 2
-      vertex -59.1769 -18.7659 0
     endloop
   endfacet
   facet normal -0.857867 0.513871 0

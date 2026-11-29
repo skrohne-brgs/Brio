@@ -40,7 +40,7 @@ Die Teile werden innen im Fahrgestell auf die Achse gefädelt. Beispiel für die
 
 ## 5. Ballast
 
-Stahl-Klebegewichte (ca. 30 g) in das Fach zwischen den Achsen kleben. Weitere ca. 15 g kommen flach in den Boden der vorderen und hinteren Elektronikbucht, damit die Lok gleichmäßig belastet ist. Alles mit Heißkleber oder Silikon fixieren, damit nichts klappert und nichts die Zahnräder erreicht.
+Stahl-Klebegewichte (ca. 25 g) in das Fach zwischen den Achsen kleben. Weitere ca. 20 g kommen flach in den Boden der vorderen und hinteren Elektronikbucht, damit die Lok gleichmäßig belastet ist. Alles mit Heißkleber oder Silikon fixieren, damit nichts klappert und nichts die Zahnräder erreicht.
 
 ## 6. Elektronik
 
