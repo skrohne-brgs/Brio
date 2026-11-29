@@ -82,7 +82,7 @@ Danach den Zapfen der Kupplung mit 2K-Epoxid in die Tasche der Stirnwand kleben.
 1. Den Akku über USB-C voll laden. Am TP4056 leuchtet die LED dann blau oder grün (je nach Modul).
 2. **Geschwindigkeit messen**: 10 gerade Schienen A (je 144 mm) ergeben **1,44 m**. Bei 0,5 m/s braucht die Lok dafür **2,9 s**. Den Knopf so lange verstellen, bis die Zeit passt, und die Stellung am Schornstein markieren.
 3. **Zugtest**: 10 Wagen in der Ebene, dann eine Rampe. Drehen die Räder durch, mehr Ballast einbauen oder die O-Ringe prüfen.
-4. **Kurventest**: Erst die große Kurve E, dann langsam die kurze E1 (siehe README, „Bekannte Unsicherheiten“).
+4. **Kurventest**: Erst die große Kurve E, dann langsam die kurze E1 (siehe README bzw. Kapitel 1 „Übersicht“, Abschnitt „Bekannte Unsicherheiten“).
 
 ## Fehlersuche
 

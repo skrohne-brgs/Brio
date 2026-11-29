@@ -27,6 +27,7 @@ Selbstgebaute Akku-Lok für Holzeisenbahnen im Brio-Format. Sie hat ein 3D-gedru
 | `tools/auslegung.py` | Physikalische Auslegung (Drehzahl, Zugkraft, Haftung, Kippen, Kurven, Laufzeit) |
 | `tools/export.sh` | Erzeugt alle STL- und Bilddateien nach Parameteränderungen neu |
 | `docs/` | Stückliste, Schaltplan, Druck, Montage, Berechnung, Sicherheit |
+| `handbuch.pdf` | **Alle Dokumente als ein druckbares A4-Handbuch** (erzeugt mit `tools/handbuch_pdf.py`) |
 
 ## So gehst du vor
 
